@@ -34,21 +34,29 @@ The Chang'e-4 lander's LND dosimeter is the one long-running surface measurement
 this record yet (gap 1 in `ASKS.md`). Three steps, nothing to install:
 
 1. Open the [Data contribution form](https://github.com/Nervous-Machine/DEBRIEF-space-lunar/issues/new?template=data-contribution.yml).
-   Name the instrument, quantity, cadence and coverage; name yourself and your institution as you want them written;
-   state your terms. The data itself does not have to be uploaded here. The cycle records where the series lives, its
-   provenance and file hashes, and your terms govern every use of it.
+   Link the public endpoint where the series can be fetched; name the instrument, quantity, cadence and coverage;
+   name yourself as you want to be written; state your terms. Nothing is uploaded here. The cycle records the link,
+   the provenance and file hashes, and your terms govern every use of it.
 2. The form becomes a `data` cycle file in a pull request under your GitHub handle, your answers copied verbatim.
    Nothing in it is edited by anyone else; a maintainer only checks that it validates and merges it.
 3. On merge the cycle is in the ledger under your name, the surface gap moves from immovable to in cycle, you are
    added to `CITATION.cff`, and the next release carries your name as a contributor of record. The first analysis
-   of the data is the rule you wrote in the form, fixed before anyone looks at the values.
+   of the data is the rule you wrote in the form, fixed before anyone looks at the values; every learning cycle run
+   on the data, and every finding it produces, carries your name under `credits`.
 
 Prefer to talk first? Open a plain issue; the forms are not required for a question.
 
 ## Where other contributions land
 
+- **A hypothesis.** One falsifiable claim about dose at the Moon, with the signals that would validate or refute it,
+  through the [Hypothesis form](https://github.com/Nervous-Machine/DEBRIEF-space-lunar/issues/new?template=hypothesis.yml).
+  Your answers are hashed and pinned to you. If the signals are public, the keeper runs a learning cycle against them
+  under your rule, citing you; if the measurement does not exist yet, the hypothesis waits as an open gap in your name.
+
 - **Cycle 2.** The c1 report ends with the rule fix a second cycle needs (a particle flag that catches decay
-  tails). The CRaTER and OMNI data are public. Pre-register, run, submit a **Rerun report**.
+  tails). The CRaTER and OMNI data are public. Pre-register, run, submit a **Rerun report**. A cross-check like c1
+  needs no kernel; it is recorded as independent confirmation. The learning cycles run through the keeper's kernel,
+  so `certified` is earned when a registered cycle has run on contributed data or a pinned hypothesis.
 - **A lunar-vicinity dose monitor** whose alerts do not wait on Earth's catalog, from any operator with an asset.
 
 Every contribution is one dated cycle in the ledger under the contributor's own name, listed in `CITATION.cff` and
